@@ -17,13 +17,13 @@ int main(void) {
 
     double x;
 
-    printf("Введiть значення x (double): ");
+    printf("Р’РІРµРґiС‚СЊ Р·РЅР°С‡РµРЅРЅСЏ x (double): ");
     if (scanf("%lf", &x) != 1) {
-        printf("Помилка введення!\n");
+        printf("РџРѕРјРёР»РєР° РІРІРµРґРµРЅРЅСЏ!\n");
         return 1;
     }
 
-    printf("Результат: %.5lf\n", calculate(x));
+    printf("Р РµР·СѓР»СЊС‚Р°С‚: %.5lf\n", calculate(x));
 
     return 0;
 }
