@@ -11,7 +11,7 @@ int main(void) {
     int arr[SIZE];
     srand((unsigned int)time(NULL));
 
-    printf("Масив: ");
+    printf("РњР°СЃРёРІ: ");
     for (int i = 0; i < SIZE; i++) {
         arr[i] = 100 + rand() % 101;
         printf("%d ", arr[i]);
@@ -31,7 +31,7 @@ int main(void) {
     }
 
     printf("Min = %d, Max = %d\n", min, max);
-    printf("Сума (min + max) = %d\n", min + max);
+    printf("РЎСѓРјР° (min + max) = %d\n", min + max);
 
     return 0;
 }
