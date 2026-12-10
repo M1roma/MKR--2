@@ -6,9 +6,9 @@ int main(void) {
 
     float a, b, c;
 
-    printf("Введіть три числа типу float: ");
+    printf("Р’РІРµРґС–С‚СЊ С‚СЂРё С‡РёСЃР»Р° С‚РёРїСѓ float: ");
     if (scanf("%f %f %f", &a, &b, &c) != 3) {
-        printf("Помилка введення!\n");
+        printf("РџРѕРјРёР»РєР° РІРІРµРґРµРЅРЅСЏ!\n");
         return 1;
     }
 
@@ -20,7 +20,7 @@ int main(void) {
         max = c;
     }
 
-    printf("Найбільше значення: %.2f\n", max);
+    printf("РќР°Р№Р±С–Р»СЊС€Рµ Р·РЅР°С‡РµРЅРЅСЏ: %.2f\n", max);
 
     return 0;
 }
